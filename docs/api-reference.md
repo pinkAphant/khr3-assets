@@ -33,13 +33,13 @@ import { inspectGlbBuffer, normalizeGlbBuffer, quarterTurnsQuaternion } from "@k
 import { createAssetVault, resolveVaultBaseUrl, normalizeVaultKey, normalizeVaultPrefix } from "@khr3/assets/client";
 ```
 
-## Subpaths
+## Subpaths ([`../src/index.ts`](../src/index.ts))
 
 - `@khr3/assets`: re-exports `client`, `worker`, `catalog`, and `gate`
-- `@khr3/assets/client`: `DEFAULT_VAULT_URL`, `KOLMO_ASSETS_URL`, `createAssetVault`, `resolveVaultBaseUrl`, `normalizeBaseUrl`, `normalizeVaultKey`, `normalizeVaultPrefix`, plus `AssetVaultClient`, `AssetVaultOptions`, `RenameAssetParams`, `VaultAssetEntry`, `VaultManifest`, `VaultTreeResponse`
-- `@khr3/assets/catalog`: `VAULT_CAR_KEYS`, `VAULT_WEAPON_KEYS`, `VAULT_CITY_KEYS`, `VAULT_CARS`, `VAULT_WEAPONS`, `VAULT_CITY`, `VAULT_CATALOG`, `createVaultCatalog`, `vaultAssetUrl`, `VaultCarId`, `VaultWeaponId`, `VaultCityId`, `VaultCatalog`
-- `@khr3/assets/worker`: `createVaultWorker`, plus `AssetsFetcher`, `JwksFetcher`, `R2BucketBinding`, `R2ListResult`, `R2ObjectMeta`, `R2ObjectWithBody`, `R2RangeInfo`, `VaultWorkerEnv`, `VaultWorkerOptions`
-- `@khr3/assets/gate`: `inspectGlbBuffer`, `normalizeGlbBuffer`, `quarterTurnsQuaternion`, plus `GateAxis`, `GateInspectionResult`, `GateNormalizeOptions`, `GateNormalizedGlbResult`, `GateTurns`, `QuarterTurn`
+- `@khr3/assets/client` ([`../src/client.ts`](../src/client.ts)): `DEFAULT_VAULT_URL`, `KOLMO_ASSETS_URL`, `createAssetVault`, `resolveVaultBaseUrl`, `normalizeBaseUrl`, `normalizeVaultKey`, `normalizeVaultPrefix`, plus `AssetVaultClient`, `AssetVaultOptions`, `RenameAssetParams`, `VaultAssetEntry`, `VaultManifest`, `VaultTreeResponse`
+- `@khr3/assets/catalog` ([`../src/catalog.ts`](../src/catalog.ts)): `VAULT_CAR_KEYS`, `VAULT_WEAPON_KEYS`, `VAULT_CITY_KEYS`, `VAULT_CARS`, `VAULT_WEAPONS`, `VAULT_CITY`, `VAULT_CATALOG`, `createVaultCatalog`, `vaultAssetUrl`, `VaultCarId`, `VaultWeaponId`, `VaultCityId`, `VaultCatalog`
+- `@khr3/assets/worker` ([`../src/worker.ts`](../src/worker.ts)): `createVaultWorker`, plus `AssetsFetcher`, `JwksFetcher`, `R2BucketBinding`, `R2ListResult`, `R2ObjectMeta`, `R2ObjectWithBody`, `R2RangeInfo`, `VaultWorkerEnv`, `VaultWorkerOptions`
+- `@khr3/assets/gate` ([`../src/gate.ts`](../src/gate.ts)): `inspectGlbBuffer`, `normalizeGlbBuffer`, `quarterTurnsQuaternion`, plus `GateAxis`, `GateInspectionResult`, `GateNormalizeOptions`, `GateNormalizedGlbResult`, `GateTurns`, `QuarterTurn`
 
 ## Vault Client (`@khr3/assets/client`)
 
