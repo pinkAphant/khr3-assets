@@ -1,6 +1,6 @@
 {
   "name": "@khr3/assets",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "Self-hosted Cloudflare R2 asset vault Worker, CORS .glb CDN, and zero-dependency client helper for khr3.",
   "license": "MIT",
   "type": "module",
